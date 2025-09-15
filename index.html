@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="contianer" >
+        <div class="logo">
+            <img src="image/logo.jpg" alt="" id="logo">
+            <h1>CodingNepal</h1>
+        </div>
+        
+        <div id="liste">
+        <ul id="ul" class="nv-list ul-bg">
+            <button id="btn-mun" onclick="mune()" class="bg-mun">MUNE</button>
+            <li class="li li_flex">Home</li>
+            <li class="li li_flex">Portfolio</li>
+            <li class="li li_flex">Courses</li>
+            <li class="li li_flex">About us</li>
+            <li class="li li_flex">contact us</li>
+        </ul>
+        </div>
+        <div class="btn-log">
+            <button id="afficher" onclick="aficher()">LOG IN</button>
+        </div>
+    </div>
+    <div id="login">
+        <div>
+            <img src="image/login-img.jpg" alt="">
+        </div>
+        <div class="page-login">
+            <button id="fermmet" onclick="fermet()"><i class="glyphicon glyphicon-remove" style="color: rgb(137, 132, 132);"></i></button>
+            <h1>LOGIN</h1>
+            <input type="text" placeholder="Email">
+            <input type="password" placeholder="Password">
+            <a href="">Forget password ?</a>
+            <button>Log in</button>
+            <p>Don't have an account? <a href="">Singup</a></p>
+        </div>
+    </div>
+    <script src="javascript.js"></script>
+</body>
+</html>

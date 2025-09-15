@@ -1,0 +1,136 @@
+body{
+    background-image: url(image/hero-bg.jpg);
+    color:rgb(255, 255, 255);
+    background-size: cover;
+   background-position: center; /* Centre l'image */
+     min-height: 100vh; /* Hauteur minimale = écran */
+    
+}
+.contianer,.logo,.nv-list{
+    display: flex;
+    justify-content: space-around;
+}
+li{
+    margin-right: 20px;
+}
+.nv-list,.btn-log{
+    margin-top: 30px;
+    list-style: none;
+}
+.btn-log button{
+    background:white;
+    color: black;
+}
+#logo{
+    width: 35px;
+    height: 35px;
+    margin-right:10px;
+    margin-top: 20px;
+    border-radius: 50%;
+}
+button{
+    width: 80px;
+    height:30px;
+    border-radius:5px;
+    border: none;
+}
+li:hover{
+    color: rgb(63, 145, 189);
+}
+#login img{
+    width: 300px;
+    height: 300px;
+    margin: 5px;
+}
+#login{
+   display: none;
+   justify-content: center;
+   background-color:white;
+   width: 610px;
+    height: 315px;
+    margin: auto;
+    z-index: 1;
+    margin-top: 70px;
+
+}
+.page-login{
+    display: flex;
+    flex-direction: column;
+    justify-content:space-between;
+     width: 300px;
+    height: 300px;
+    margin: 5px;
+    color:black;
+    text-align: center;
+}
+.page-login button{
+    background-color: rgb(43, 182, 252);
+    border: none;
+    width: 100%;
+    height: 35px;
+}
+.page-login input{
+    width: 95%;
+    height: 35px;
+}
+a{
+  color: rgb(43, 182, 252);  
+}
+#fermmet{
+    background-color: rgb(255, 255, 255);
+    width: 10px;
+    height: 10px;
+    display: flex;
+    justify-content: flex-end;
+    margin-left: 280px;
+}
+.mun,.bg-mun{
+    display: none;
+
+}
+@media (max-width:800px) {
+    .bg-mun,.mun,.contianer,.logo,.nv-list{
+    display: flex;
+    justify-content: space-around;
+    }
+   
+    .ul{
+        position: relative;
+        padding: auto;
+        display: flex;
+        flex-direction: column;
+        gap:7px;
+        background-color: rgba(228, 250, 255, 0.107);
+        padding: 0 ;
+        width: 150px;
+        border-radius: 5px;
+    }
+    .mun{
+        background-color: rgba(255, 255, 255, 0);
+        border-radius: 5px;
+        color: black;
+        padding: 0 ;
+        margin: auto;
+    }
+    li{
+        color: black;
+        margin: 0px;
+        padding: 0 10px;
+        margin: auto;
+    }
+    .li_flex{
+        display: none;
+    }
+    li:hover{
+        background-color: rgba(197, 215, 231, 0.801);
+    }
+    .bg-mun{
+        background-color: rgba(255, 255, 255);
+        border-radius: 5px;
+        color: black;
+        padding: 4  4;
+        margin: auto;
+    }
+
+    
+}
